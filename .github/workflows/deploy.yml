@@ -6,6 +6,10 @@ on:
     paths:  
       - 'docs/**'  # docs目录变化时触发  
       - 'mkdocs.yml'  # 配置文件变化时触发
+
+permissions:
+  contents: write
+
 jobs:  
   deploy:  
     runs-on: ubuntu-latest  
